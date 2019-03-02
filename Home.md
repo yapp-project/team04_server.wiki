@@ -11,9 +11,12 @@ Node.js
 > 4. AWS S3 연동 (추후 개인이 찍거나 가지고 있는 사진 업로드)
 > 5. DB 모델링
 
-# 3월 3주차 까지의 Agenda
+# 3월 2주차 까지의 Agenda
 - Node.js 공부
-- 
+- 우리는 [해당 api 리스트](http://www.nongsaro.go.kr/portal/ps/psz/psza/contentMain.ps?menuId=PS03954) 에서 **실내정원용 식물**을 다룰 예정  
+- 한번 분석해보고 데이터를 받아와보기
+- 위에서 언급한 [MVC 모델](https://mygumi.tistory.com/105)을 읽어보고 이해해오기
+
 
 ## To 기획
 
@@ -24,6 +27,7 @@ Node.js
 > [해당 api 리스트](http://www.nongsaro.go.kr/portal/ps/psz/psza/contentMain.ps?menuId=PS03954) 에서 **실내정원용 식물**을 다룰 예정  
 > 샘플은 [여기](http://api.nongsaro.go.kr/sample/rest/garden/gardenList.jsp) 참고  
 > 해당 내용 참고하고 우리가 식물에 대해 더 받아야할 정보가 있는지 확인 필요  
+> A : 3월 2주차까지 분석해보고 답변 주겠음 (기획)
 
   
 => 해당 내용이 확정된 이후 서버 작업이 가능함!
